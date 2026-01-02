@@ -1,0 +1,6 @@
+@AnimeWeb.API_HostAddress = http://localhost:5099
+
+GET {{AnimeWeb.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

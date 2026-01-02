@@ -1,0 +1,27 @@
+# General
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Frontend (Node.js / React / Vite)
+anime-web-client/node_modules/
+anime-web-client/dist/
+anime-web-client/build/
+anime-web-client/.env
+anime-web-client/.env.local
+anime-web-client/npm-debug.log*
+anime-web-client/yarn-debug.log*
+anime-web-client/yarn-error.log*
+
+# Backend (ASP.NET Core)
+AnimeWeb.API/bin/
+AnimeWeb.API/obj/
+AnimeWeb.API/.vs/
+AnimeWeb.API/*.user
+AnimeWeb.API/*.pdb
+AnimeWeb.API/appsettings.Development.json
+AnimeWeb.API/appsettings.Local.json
+
+# If you want to keep appsettings.Development.json but ignore changes, you can use 'git update-index --skip-worktree' instead.
+# For now, I'm adding it to ignore to prevent accidental commit of local secrets.
